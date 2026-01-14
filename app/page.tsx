@@ -485,18 +485,18 @@ export default function Home() {
               </p>
               <div className="space-y-4 sm:space-y-6">
                 <a
-                  href="mailto:asepwahid@example.com"
+                  href="mailto:kakaaina69@gmail.com"
                   className={`flex items-center gap-3 sm:gap-4 p-3 sm:p-4 bg-white/5 rounded-xl hover:bg-white/10 hover:scale-105 transition-all cursor-pointer glow ${visibleSections.has('contact') ? 'animate-slideInLeft' : 'opacity-0'}`}
                   style={{ animationDelay: '0.2s' }}
                 >
                   <Mail className="w-6 h-6 text-white animate-pulse" />
                   <div className="min-w-0 flex-1">
                     <p className="text-xs sm:text-sm text-gray-400">Email</p>
-                    <p className="text-sm sm:text-lg truncate">asepwahid@example.com</p>
+                    <p className="text-sm sm:text-lg truncate">kakaaina69@gmail.com</p>
                   </div>
                 </a>
                 <a
-                  href="https://wa.me/6281234567890"
+                  href="https://wa.me/6281321912980"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`flex items-center gap-3 sm:gap-4 p-3 sm:p-4 bg-white/5 rounded-xl hover:bg-white/10 hover:scale-105 transition-all cursor-pointer glow ${visibleSections.has('contact') ? 'animate-slideInLeft' : 'opacity-0'}`}
@@ -505,7 +505,7 @@ export default function Home() {
                   <FaWhatsapp className="w-6 h-6 text-white animate-pulse" />
                   <div className="min-w-0 flex-1">
                     <p className="text-xs sm:text-sm text-gray-400">WhatsApp</p>
-                    <p className="text-sm sm:text-lg truncate">+62 812-3456-7890</p>
+                    <p className="text-sm sm:text-lg truncate">+62 813-2191-2980</p>
                   </div>
                 </a>
               </div>
