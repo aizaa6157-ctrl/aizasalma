@@ -1,8 +1,7 @@
 ﻿"use client";
 
 import { useState, useEffect } from "react";
-import StatsCounter from "./components/StatsCounter";
-import { Atom, Globe, Palette, BarChart3, TrendingUp, Smartphone, PenTool, Mail, Landmark, ShoppingBag, Building2, Share2, Newspaper, Video } from "lucide-react";
+import { Atom, Globe, Palette, BarChart3, TrendingUp, Smartphone, PenTool, Mail, Landmark, Newspaper } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 
 export default function Home() {
@@ -18,30 +17,7 @@ export default function Home() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const fullName = "Asep Wahid";
 
-  // Count Up Component
-  const CountUp = ({ end, suffix = "" }: { end: number; suffix?: string }) => {
-    const [count, setCount] = useState(0);
 
-    useEffect(() => {
-      let start = 0;
-      const duration = 2000;
-      const increment = end / (duration / 16);
-
-      const timer = setInterval(() => {
-        start += increment;
-        if (start >= end) {
-          setCount(end);
-          clearInterval(timer);
-        } else {
-          setCount(Math.floor(start));
-        }
-      }, 16);
-
-      return () => clearInterval(timer);
-    }, [end]);
-
-    return <>{count}{suffix}</>;
-  };
 
   useEffect(() => {
     // Loading animation
@@ -187,40 +163,9 @@ export default function Home() {
       result: "Portal Berita Profesional",
       link: "https://www.artha-news.com/"
     },
-    {
-      title: "Video Promosi AI",
-      description: "Video promosi produk dengan AI editing tools, meningkatkan engagement & konversi untuk campaign digital",
-      tech: ["AI Video", "CapCut", "Video Editing"],
-      gradient: "from-blue-500/20 to-cyan-500/20",
-      result: "Video Promosi AI",
-      link: "https://www.facebook.com/reel/2423710754750045",
-      icon: ""
-    },
-    {
-      title: "Contoh Konten Facebook Pro",
-      description: "Konten video profesional untuk Facebook dengan AI editing yang engaging, terbukti meningkatkan reach & interaction",
-      tech: ["AI Video", "CapCut", "Content Creation"],
-      gradient: "from-purple-500/20 to-pink-500/20",
-      result: "Video AI Marketing",
-      link: "https://www.facebook.com/reel/1622810269067207?locale=id_ID",
-      icon: ""
-    },
-    {
-      title: "Kampanye Social Media",
-      description: "Strategi social media marketing lengkap dengan content planning & ads management yang terbukti meningkatkan followers & engagement",
-      tech: ["Instagram", "Facebook", "TikTok"],
-      gradient: "from-pink-500/20 to-orange-500/20",
-      result: "10x Followers",
-      icon: ""
-    },
   ];
 
-  const stats = [
-    { number: 50, label: "Proyek Selesai", suffix: "+" },
-    { number: 30, label: "Klien Puas", suffix: "+" },
-    { number: 5, label: "Tahun Pengalaman", suffix: "+" },
-    { number: 100, label: "Tingkat Kepuasan", suffix: "%" },
-  ];
+
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -451,9 +396,6 @@ export default function Home() {
                     {index === 0 && <Landmark className="w-16 h-16 sm:w-20 sm:h-20 text-white animate-float relative z-10" style={{ animationDelay: '0s' }} />}
                     {index === 1 && <Newspaper className="w-16 h-16 sm:w-20 sm:h-20 text-white animate-float relative z-10" style={{ animationDelay: '0.2s' }} />}
                     {index === 2 && <Newspaper className="w-16 h-16 sm:w-20 sm:h-20 text-white animate-float relative z-10" style={{ animationDelay: '0.4s' }} />}
-                    {index === 3 && <Video className="w-16 h-16 sm:w-20 sm:h-20 text-white animate-float relative z-10" style={{ animationDelay: '0.6s' }} />}
-                    {index === 4 && <Video className="w-16 h-16 sm:w-20 sm:h-20 text-white animate-float relative z-10" style={{ animationDelay: '0.8s' }} />}
-                    {index === 5 && <Share2 className="w-16 h-16 sm:w-20 sm:h-20 text-white animate-float relative z-10" style={{ animationDelay: '1s' }} />}
                     <div className="absolute inset-0 bg-white/0 group-hover:bg-white/10 transition-all" />
                   </div>
 
