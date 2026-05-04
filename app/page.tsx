@@ -163,7 +163,7 @@ export default function Home() {
   const projects = [
     {
       title: "Website Desa Sukamenak Sukarame",
-      description: "Website resmi pemerintah desa dengan sistem informasi lengkap dan user-friendly untuk melayani masyarakat",
+      description: "Project pemerintah: Website resmi desa dengan sistem informasi terintegrasi, meningkatkan transparansi & pelayanan publik untuk 5000+ warga",
       tech: ["WordPress", "Responsive Design", "SEO"],
       gradient: "from-emerald-500/20 to-cyan-500/20",
       result: "5000+ Warga Terlayani",
@@ -173,7 +173,7 @@ export default function Home() {
     },
     {
       title: "Portal Berita Online",
-      description: "Website portal berita dengan sistem CMS lengkap untuk publikasi artikel dan berita terkini",
+      description: "Portal berita modern dengan Next.js, sistem CMS lengkap, dan SEO optimization untuk reach maksimal",
       tech: ["Next.js", "Responsive Design", "SEO"],
       gradient: "from-violet-500/20 to-purple-500/20",
       result: "Portal Berita Modern",
@@ -181,7 +181,7 @@ export default function Home() {
     },
     {
       title: "Artha News",
-      description: "Portal berita online profesional dengan konten berita terkini dan sistem publikasi yang modern",
+      description: "Portal berita profesional dengan traffic tinggi, sistem publikasi otomatis, dan monetization ready",
       tech: ["WordPress", "News CMS", "SEO"],
       gradient: "from-orange-500/20 to-red-500/20",
       result: "Portal Berita Profesional",
@@ -189,7 +189,7 @@ export default function Home() {
     },
     {
       title: "Video Promosi AI",
-      description: "Video promosi produk yang dibuat dengan AI tools untuk meningkatkan engagement dan konversi",
+      description: "Video promosi produk dengan AI editing tools, meningkatkan engagement & konversi untuk campaign digital",
       tech: ["AI Video", "CapCut", "Video Editing"],
       gradient: "from-blue-500/20 to-cyan-500/20",
       result: "Video Promosi AI",
@@ -198,7 +198,7 @@ export default function Home() {
     },
     {
       title: "Contoh Konten Facebook Pro",
-      description: "Konten video profesional untuk Facebook dengan editing AI yang menarik dan engaging untuk meningkatkan reach",
+      description: "Konten video profesional untuk Facebook dengan AI editing yang engaging, terbukti meningkatkan reach & interaction",
       tech: ["AI Video", "CapCut", "Content Creation"],
       gradient: "from-purple-500/20 to-pink-500/20",
       result: "Video AI Marketing",
@@ -207,7 +207,7 @@ export default function Home() {
     },
     {
       title: "Kampanye Social Media",
-      description: "Strategi social media yang meningkatkan followers 10x lipat",
+      description: "Strategi social media marketing lengkap dengan content planning & ads management yang terbukti meningkatkan followers & engagement",
       tech: ["Instagram", "Facebook", "TikTok"],
       gradient: "from-pink-500/20 to-orange-500/20",
       result: "10x Followers",
@@ -351,11 +351,10 @@ export default function Home() {
               {typedText || "Asep Wahid"}<span className="animate-pulse">|</span>
             </h1>
             <p className={`text-lg sm:text-xl md:text-2xl text-gray-300 mb-6 sm:mb-8 px-4 ${isVisible ? 'animate-fadeInUp' : 'opacity-0'}`} style={{ animationDelay: '0.4s' }}>
-              Web Developer & Digital Marketing
+              Web Developer & Digital Marketing untuk UMKM
             </p>
             <p className={`text-base sm:text-lg text-gray-400 mb-8 sm:mb-12 max-w-2xl mx-auto px-4 ${isVisible ? 'animate-fadeInUp' : 'opacity-0'}`} style={{ animationDelay: '0.6s' }}>
-              Membangun website yang indah dan menghasilkan penjualan.
-              Dari coding sampai campaign, saya handle semuanya untuk kesuksesan bisnis Anda.
+              Saya bantu bisnis Anda tumbuh dengan website yang tidak hanya cantik, tapi juga menghasilkan leads & penjualan nyata. Dari coding sampai campaign ads - solusi lengkap untuk kesuksesan digital Anda.
             </p>
             <div className={`flex flex-col sm:flex-row gap-4 justify-center px-4 ${isVisible ? 'animate-fadeInUp' : 'opacity-0'}`} style={{ animationDelay: '0.8s' }}>
               <a
@@ -381,10 +380,10 @@ export default function Home() {
             <h2 className={`text-3xl sm:text-4xl md:text-5xl font-bold mb-8 sm:mb-12 text-center gradient-text ${visibleSections.has('about') ? 'animate-fadeInUp' : 'opacity-0'}`}>Tentang Saya</h2>
             <div className={`bg-white/5 backdrop-blur-sm rounded-2xl p-6 sm:p-8 border border-white/10 hover:border-white/20 transition-all glow ${visibleSections.has('about') ? 'animate-scaleIn' : 'opacity-0'}`}>
               <p className={`text-base sm:text-lg text-gray-300 leading-relaxed mb-4 sm:mb-6 ${visibleSections.has('about') ? 'animate-slideInLeft' : 'opacity-0'}`} style={{ animationDelay: '0.2s' }}>
-                Saya adalah Web Developer dan Digital Marketing yang berpengalaman dalam membangun website modern dan menjalankan kampanye marketing yang efektif. Dengan keahlian di bidang teknologi dan marketing, saya memberikan solusi lengkap untuk kesuksesan bisnis online Anda.
+                Halo! Saya Asep Wahid, Web Developer & Digital Marketer yang passionate membantu UMKM & startup berkembang di dunia digital. Dengan pengalaman menangani project pemerintah (Website Desa) hingga campaign ads yang meningkatkan penjualan, saya paham betul apa yang dibutuhkan bisnis Anda untuk sukses online.
               </p>
               <p className={`text-base sm:text-lg text-gray-300 leading-relaxed ${visibleSections.has('about') ? 'animate-slideInRight' : 'opacity-0'}`} style={{ animationDelay: '0.4s' }}>
-                Pendekatan saya menggabungkan keahlian teknis dalam pembuatan website dengan strategi marketing yang terbukti meningkatkan penjualan. Saya tidak hanya membuat website yang cantik, tapi juga website yang menghasilkan leads dan konversi.
+                Saya tidak hanya bikin website cantik - saya bangun solusi digital lengkap yang benar-benar menghasilkan ROI. Dari development website yang fast & SEO-friendly, sampai campaign ads yang convert, semuanya saya handle untuk kesuksesan bisnis Anda.
               </p>
             </div>
 
@@ -481,7 +480,7 @@ export default function Home() {
             <h2 className={`text-3xl sm:text-4xl md:text-5xl font-bold mb-8 sm:mb-12 text-center gradient-text ${visibleSections.has('contact') ? 'animate-fadeInUp' : 'opacity-0'}`}>Hubungi Saya</h2>
             <div className={`bg-white/5 backdrop-blur-sm rounded-2xl p-6 sm:p-8 border border-white/10 hover:border-white/20 transition-all glow ${visibleSections.has('contact') ? 'animate-scaleIn' : 'opacity-0'}`}>
               <p className="text-center text-gray-300 mb-6 sm:mb-8 text-base sm:text-lg">
-                Punya project atau butuh jasa Web Development & Digital Marketing? Mari bekerja sama untuk kesuksesan bisnis Anda!
+                Siap untuk tumbuh di dunia digital? Mari diskusi project Anda! Saya siap bantu dari development website sampai campaign ads yang menghasilkan. Konsultasi gratis untuk project pertama!
               </p>
               <div className="space-y-4 sm:space-y-6">
                 <a
